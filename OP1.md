@@ -26,6 +26,7 @@ Conflict exists when one person has a need of another and that need is not being
 
 #### High Power Distance Index and Uncertainty Avoidance Index
 Members tend not to voice their opinions or initiate action during the meeting. There is generally a desire for harmony or conformity. Hence, decisions made by the leader in a group are often unchallenged. In some cases, it may be wise if the leader recognizes his role in encouraging discussion and it is also useful to appoint a devil's advocate whose purpose is to challenge ideas. If the team is able to discuss freely, they then move to the next stage.
+<br>
 成员往往不会在会议期间发表意见或采取行动。人们普遍渴望和谐或顺从。因此，团队中的领导者做出的决定通常不会受到挑战。在某些情况下，如果领导者认识到他在鼓励讨论方面的作用可能是明智的，并且任命一个旨在挑战想法的魔鬼代言人也很有用。如果团队能够自由讨论，他们就会进入下一阶段。
 
 ### Storming
@@ -51,7 +52,7 @@ Team members may compete with each other for acceptance of their ideas and statu
 * Assertive [əˈsɜːtɪv] 坚决主张的
 * Cooperative [kəʊˈɒpərətɪv] 配合的
 
-![ConflictManagement](https://user-images.githubusercontent.com/62185825/131381871-b003d152-a708-40c6-bf55-41a59b6a2a1a.jpg)
+<img src="https://user-images.githubusercontent.com/62185825/131381871-b003d152-a708-40c6-bf55-41a59b6a2a1a.jpg" alt="ConflictManagement" width="600"/>
 
 * Competing [kəmˈpiːtɪŋ] 竞争
 * Collaborating [kəˈlæbəreɪtɪŋ] 合作
@@ -94,7 +95,7 @@ Negotiation is a dialogue between two or more people with divergent positions wi
 <br >
 谈判是两个或两个以上立场不同的人之间的对话，目的是达成共识并希望取得有益的结果。
 
-![NegotiationSteps](https://user-images.githubusercontent.com/62185825/131381915-d69a47c5-7923-4e8a-989c-abf4be4c6f40.jpg)
+<img src="https://user-images.githubusercontent.com/62185825/131381915-d69a47c5-7923-4e8a-989c-abf4be4c6f40.jpg" alt="NegotiationSteps" width="600"/>
 
 ## Steps
 * Preparation
