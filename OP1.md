@@ -155,7 +155,7 @@ During the actual discussion and negotiation, culture may affect how a person co
     <br>
     在这种情况下，接收者负责根据上下文、规范、说话者的身份和位置以及非语言线索解码伪装内容。
 
-### Self-enhancenment自我提升 vs Self-effacement自我谦避
+### Self-enhancenment 自我提升 vs Self-effacement [ɪˈfeɪsmənt] 自我谦避
 * Self-enhancenment
     * *Example: Thank you very much for the recognition. It was really challenging, crunching numbers and coming up with a foolproof financial plan. This took many late nights, but I'm glad the client appreciated it.*
 * Self-effacement
@@ -165,7 +165,7 @@ We can see two distinct replies. One enhances self by focusing on what he has do
 <br>
 我们可以看到两个不同的回复。 一个人通过专注于他所做的事情来增强自我。 而另一个则通过让自己显得微不足道来抹去他所做的一切。 在个人主义文化中，员工可以而且应该对他们的个人成就保持开放和直接的态度，而提倡集体主义和社会和谐的文化通常要求员工保持言语克制和谦虚。
 
-### Elaborate详尽的 vs Understated淡雅的
+### Elaborate 详尽的 vs Understated 淡雅的
 * Elaborate
     * *Example: The financial plan was a fabulous idea. It's a tremendous feat to be able to knock our competitors and clinch the deal. Well Done!*
 * Understated
